@@ -48,13 +48,7 @@
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
     </td>
   </tr>
-  <tr>
-    <td><b>💻 Workbench</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-    </td>
-  </tr>
+  
 </table>
 
 ## 🤝 Connect with Me
